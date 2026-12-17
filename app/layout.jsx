@@ -1,3 +1,4 @@
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import "./globals.css";
 import { Cormorant_Garamond, Manrope, Sora } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
@@ -52,6 +53,7 @@ export default async function RootLayout({ children }) {
           <ContentProvider initialContent={content}><SiteChrome>{children}</SiteChrome></ContentProvider>
         </I18nProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
